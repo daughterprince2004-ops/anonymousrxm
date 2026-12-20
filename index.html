@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>anonymousRXM</title>
+<meta name="description" content="A picture board.">
+<meta name="theme-color" content="#0b0b0f">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@200;300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="masthead">
+  <button id="prof" class="prof" type="button" aria-label="Account" hidden></button>
+  <h1 id="site-title"><a href="./">anonymousRXM</a></h1>
+  <p id="site-desc"></p>
+
+  <div class="toolbar">
+    <label class="search">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
+      <input id="q" type="search" placeholder="Search pictures" autocomplete="off" aria-label="Search pictures">
+    </label>
+    <button id="liked-btn" class="chip" type="button" aria-pressed="false">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.5-9.2C1.2 8.6 3 5.5 6.2 5.5c2 0 3.4 1.1 5.8 3.3 2.4-2.2 3.8-3.3 5.8-3.3 3.2 0 5 3.1 3.7 6.3C19.5 16.4 12 21 12 21z"/></svg>
+      Liked
+    </button>
+  </div>
+  <div id="tags" class="tags" aria-label="Filter by tag"></div>
+</header>
+
+<main>
+  <div id="board" class="board" aria-live="polite"></div>
+  <p id="empty" class="empty" hidden>No pictures yet.</p>
+  <div class="more"><button id="more" class="chip big" type="button" hidden>Load more</button></div>
+</main>
+
+<footer class="footer"><span id="foot-title">anonymousRXM</span> &middot; <a id="owner-link" href="#">Owner</a></footer>
+
+<!-- single post view -->
+<div id="view" class="view" role="dialog" aria-modal="true" aria-label="Picture post" hidden></div>
+
+<script src="firebase-config.js"></script>
+<script src="social.js"></script>
+<script src="app.js"></script>
+<script src="admin.js"></script>
+</body>
+</html>
