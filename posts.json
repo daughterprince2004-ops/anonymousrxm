@@ -3,5 +3,7 @@
     "title": "anonymousRXM",
     "description": ""
   },
-  "posts": []
+  "posts": [{ "id": "beach", "title": "Beach day", "date": "2026-12-21", "tags": ["beach"],
+  "images": [ { "src": "images/IMG_0007.jpg" } ] }
+]
 }
